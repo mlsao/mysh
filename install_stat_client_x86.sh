@@ -7,7 +7,7 @@ cd /opt
 
 
 wget https://raw.githubusercontent.com/mlsao/mysh/refs/heads/main/stat_client.service?token=GHSAT0AAAAAAC5DVBMXCWIJPZJL2DFV2XGQZ4N4RTA
-wget -O /opt/client/stat_client 
+wget -O /opt/client/stat_client https://raw.githubusercontent.com/mlsao/mysh/refs/heads/main/stat_client_x86?token=GHSAT0AAAAAAC5DVBMWUB7K4HZGN754WWHUZ4N46OA
 
 echo "请输入节点名称:"  
 read input_value
