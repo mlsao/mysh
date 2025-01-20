@@ -2,7 +2,7 @@
 
 
 cd /opt
-
+mkdir /opt/client/
 
 
 
