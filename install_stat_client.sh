@@ -21,7 +21,7 @@ thub_project="zdz/ServerStatus-Rust"
 tag=$(curl -m 10 -sL "https://api.github.com/repos/$github_project/releases/latest" | grep "tag_name" | head -n 1 | awk -F ":" '{print $2}' | sed 's/\"//g;s/,//g;s/ //g')
 # step 1: 下载和解压客户端
 curl -L -O https://github.com/zdz/ServerStatus-Rust/releases/download/${tag}/client-${OS_ARCH}-unknown-linux-musl.zip
-unzip -o "client-${OS_ARCH}-unknown-linux-musl.zip"
+unzip  "client-${OS_ARCH}-unknown-linux-musl.zip"
 rm "client-${OS_ARCH}-unknown-linux-musl.zip"
 
 
