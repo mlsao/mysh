@@ -3,7 +3,7 @@
 
 cd /opt
 
-
+mkdir /opt/client/
 
 
 wget https://raw.githubusercontent.com/mlsao/mysh/refs/heads/main/stat_client.service?token=GHSAT0AAAAAAC5DVBMXCWIJPZJL2DFV2XGQZ4N4RTA
