@@ -15,7 +15,7 @@ Type=simple
 User=root
 Group=root
 WorkingDirectory=/opt/client
-ExecStart=/opt/client/stat_client -a  http://地址:端口/report --alias 默认 -g auto -p p2p
+ExecStart=/opt/client/stat_client -a  http://http://fefe.panel.chibaba.filegear-sg.me:8080/report --alias 默认 -g auto -p p2p
 Restart=always
 #Environment=DEBUG=true
 
